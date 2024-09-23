@@ -39,4 +39,4 @@ To stop musicbox run the following while in the the folder of the directory:
 - [ ] Delay cleanup until all downloaded files are validated
 - [ ] Move all parts of the build script to the docker file
 - [ ] Support architectures other than amd64
-
+- [ ] Add option to create a fallback audio file
