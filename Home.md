@@ -45,4 +45,5 @@ To stop musicbox run the following while in the the folder of the directory:
 - [ ] Move all parts of the build script to the docker file
 - [ ] Support architectures other than amd64
 - [ ] Add option to create a fallback audio file
+- [ ] Support running in a subfolder
 - [x] Add env var for selecting between pulseaudio and wireplumber on the host
