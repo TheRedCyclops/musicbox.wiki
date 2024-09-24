@@ -21,7 +21,12 @@ Installing musicbox is as simple as following these 8 simple steps
    `git clone https://github.com/TheRedCyclops/musicbox`
 6. Change your working directory to the newly cloned repository
    `cd musicbox`
-7. Open docker-compose.yml with your favorite text editor and set `MUSICBOX_GDRIVE_TAR` to the full path to the file you exported previously, and `MUSICBOX_AUDIO_SERVER` to the audio server running on the host, currently the valid values are: wireplumber and pulseaudio 
+7. Open docker-compose.yml with your favorite text editor and
+   set `MUSICBOX_GDRIVE_TAR` to the full path to the file you exported previously
+   set `MUSICBOX_AUDIO_SERVER` to the audio server running on the host, currently the valid values are: alsa, pipewire and pulseaudio 
+   * if using alsa uncomment the lines 6 and 7
+   * if using pipewire run the command on line 13 (remember to remove the # at the start!), uncomment the next line (14) and copy the output of the command output after the dash, an example is provided
+   * if using pulseaudio run the command on line 17 (remember to remove the # at the start!) uncomment the lines 18,23 and 24 
 8. execute the following command to start musicbox, it will also restart automatically on boot
    `docker compose up -d`
 
@@ -40,4 +45,4 @@ To stop musicbox run the following while in the the folder of the directory:
 - [ ] Move all parts of the build script to the docker file
 - [ ] Support architectures other than amd64
 - [ ] Add option to create a fallback audio file
-- [ ] Add env var for selecting between pulseaudio and wireplumber on the host
+- [x] Add env var for selecting between pulseaudio and wireplumber on the host
