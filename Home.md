@@ -65,7 +65,7 @@ post-proccessing=true
 
 ## Developer Information
 ## Roadmap
-- [ ] Add usage instructions
+- [x] Add usage instructions
 - [ ] Add troubleshooting instructions
 - [ ] Add developer information
 - [ ] Automatically create all needed files in google drive
