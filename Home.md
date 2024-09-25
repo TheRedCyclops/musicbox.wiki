@@ -1,6 +1,6 @@
 # Documentation
 
-Musicbox is a program writen in bash that will play audio either provided by the user or downloaded from youtube at an specified time
+Musicbox is a program writen in bash that will play audio either provided by the user or downloaded from youtube at the specified time
 
 ## Index
 
